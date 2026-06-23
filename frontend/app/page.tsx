@@ -35,7 +35,7 @@ export default function ProductBrowser() {
     try {
       // Build the URL with current filters and the active cursor
       const activeCursor = cursorStack[currentIndex];
-      const url = new URL("http://localhost:3001/api/products");
+      const url = new URL("https://codevector-backend-nts8.onrender.com/api/products");
       url.searchParams.append("limit", "50");
       if (category) url.searchParams.append("category", category);
       if (activeCursor) url.searchParams.append("cursor", activeCursor);
